@@ -1,1 +1,4 @@
-[]
+[
+    "vless://43080f14-bc62-4c51-bb90-7e6ed77efaf2@3.88.139.140:24715?type=tcp&encryption=none&security=none#Other-United Stated VIP 9379",
+    "vless://a223ebdb-2098-431a-96c3-38384188c93e@156.244.16.60:443?type=tcp&path=%2F&host=zula.ir&headerType=http&security=none#Other-Germany PO 8069"
+]
