@@ -1,3 +1,5 @@
 [
-    "vless://e99dd35b-0443-4417-8082-5b46cc84ff9e@178.95.90.135:443?encryption=none&type=tcp&security=tls&sni=admob2.vasetipg.info&alpn=h2%2Chttp%2F1.1&fp=chrome#OtherX-Unknown%200"
+    "vless://e99dd35b-0443-4417-8082-5b46cc84ff9e@178.95.90.135:443?encryption=none&type=tcp&security=tls&sni=admob2.vasetipg.info&alpn=h2%2Chttp%2F1.1&fp=chrome#OtherX-Unknown%200",
+    "vless://6a50cdac-081c-4c72-a550-3e36c954f9ac@88.218.16.147:2006?encryption=none&type=tcp&security=reality&sni=intel.com&fp=chrome&pbk=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&sid=9c9d3361aca8&spx=%2F7ef37f27704abd0#OtherX-Unknown%200",
+    "vless://92d03a60-3c75-4024-9819-f4ed5684590a@88.218.16.147:2006?encryption=none&type=tcp&security=reality&sni=intel.com&fp=chrome&pbk=_3eieL0neHz5Wxib65LPpIMyT7G_rEbkKwwdC6Os53E&sid=8e23b537aa&spx=%2F09fb6ef27e1b8cc#OtherX-Unknown%200"
 ]
