@@ -2,7 +2,7 @@
     "success": true,
     "data": [
         {
-            "domain": "https://v2speedappcreator.space/api"
+            "domain": "http://v2speedappcreator.space/api"
         }
     ],
     "message": "Operation completed successfully"
